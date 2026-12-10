@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+*.nii
+*.nii.gz
+*.dcm
+*.dcm.gz
+*.h5
+*.mgz
