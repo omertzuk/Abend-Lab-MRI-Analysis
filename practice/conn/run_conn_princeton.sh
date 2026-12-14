@@ -4,6 +4,8 @@
 #   2. matlab -batch runs conn_princeton_batch.m with CONN 25.b + SPM25 on the path
 # Everything is logged to derivatives/conn_princeton_<date>_<time>.log.
 # Usage: bash practice/conn/run_conn_princeton.sh   (e.g. inside tmux; takes a while)
+#        CONN_STEPS=qc bash practice/conn/run_conn_princeton.sh   (QC only, on the existing project;
+#        CONN_STEPS is read by conn_princeton_batch.m: "main", "qc" or the default "main,qc")
 set -euo pipefail
 
 DERIV="/media/user/Data Disk/practice/princeton/derivatives"
